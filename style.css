@@ -1,0 +1,719 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black-color: #222222;
+    --color-text-and-background: #FFFFFF;
+    --margin-right-hero: 1.25rem;
+    --padding-sections: 3.75rem 1.25rem 3.75rem 1.25rem;
+    --border-color: #FF3C3C;
+}
+
+html {
+    font-size: 1rem;
+    line-height: 24px;
+}
+
+body {
+    font-family: 'Oswald', sans-serif;
+    background-color: var(--black-color);
+}
+
+a {
+    color: var(--color-text-and-background);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--border-color);
+}
+
+p {
+    font-family: "Mulish", sans-serif;
+    font-weight: 400;
+}
+
+button:hover {
+    background-color: var(--border-color);
+    color: var(--black-color);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.burger {
+    display: none;
+}
+
+.links {
+    display: flex;
+    margin-left: auto;
+    gap: 30px;
+    margin-right: 60px;
+}
+
+.links a {
+    padding: 0;
+}
+
+.hero {
+    color: var(--color-text-and-background);
+    display: flex;
+    height: 53.875rem;
+    max-width: 86rem;
+}
+
+.left-side {
+    display: flex;
+    flex-direction: row;
+    writing-mode: vertical-rl;
+    padding: 3.75rem 1rem 3.75rem 1rem;
+    gap: 0.75rem;
+    align-items: center;
+    margin-right: var(--margin-right-hero);
+    height: 100%
+}
+
+.vertically-text {
+    transform: rotate(180deg);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.vertically-line {
+    min-height: 200px;
+    background-color: var(--color-text-and-background);
+    width: 0.063rem;
+    position: relative;
+    height: stretch;
+}
+
+.center-side {
+    display: flex;
+}
+
+.up-block {
+    padding: 10rem 2.5rem 3.75rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3.75rem;
+}
+
+.wrapper-info {
+    display: flex;
+    flex-direction: row;
+    gap: 3.75rem;
+}
+
+.info {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.block-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    white-space: nowrap;
+}
+
+.plus {
+    font-size: 3rem;
+    line-height: 3.375rem;
+}
+
+.digits-hero {
+    font-size: 3rem;
+    font-weight: 300;
+    line-height: 3.375rem;
+}
+
+#hero-h1 {
+    font-weight: 300;
+    font-size: 7.25rem;
+    line-height: 8.25rem;
+}
+
+.subhead {
+    font-size: 1.25rem;
+    font-weight: 400;
+    font-family: 'Oswald', sans-serif;
+    line-height: 1.75rem;
+}
+
+.text-scroll {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    padding-top: 5.5rem;
+    align-items: center;
+}
+
+.text-scroll:hover {
+    color: var(--border-color);
+
+}
+
+.arrow:hover {
+    color: var(--border-color);
+}
+
+
+.on-right-side-from-center {
+    margin: 0 1.25rem;
+}
+
+.on-right-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    padding: 3.75rem 0;
+}
+
+.my-name {
+    width: 230px;
+    text-align: end;
+}
+
+.about-me {
+    background-color: var(--color-text-and-background);
+    display: grid;
+    grid-template-columns: repeat(3, 27.5rem);
+    gap: 2.5rem;
+    padding: var(--padding-sections);
+}
+
+#about-me-h2 {
+    margin: 1.25rem 0;
+    font-weight: 400;
+}
+
+.about-me-center {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.about-me-on-right {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.portfolio {
+    padding: var(--padding-sections);
+    color: var(--color-text-and-background);
+}
+
+.up-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 360px;
+    margin-bottom: 2.5rem;
+}
+
+.up-section h2 {
+    font-weight: 400;
+    line-height: 2.5rem;
+}
+
+.gallery {
+    display: flex;
+    justify-content: space-between;
+    margin-left: -19px;
+    margin-right: -18px;
+    gap: 1.25rem;
+}
+
+.second-photo {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.fivst-photo {
+    margin-top: auto;
+}
+
+.sixst-photo {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.price {
+    background-color: var(--color-text-and-background);
+    padding: var(--padding-sections);
+}
+
+.pricing {
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+}
+
+.pricing h2 {
+    font-weight: 400;
+    font-size: 2rem;
+    line-height: 2.5rem;
+}
+
+.choose {
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(4, 20rem);
+    gap: 2.5rem;
+}
+
+.info-card {
+    border: 1px solid;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    height: 31.25rem;
+    justify-content: space-between;
+}
+
+.info-card:hover {
+    border-color: var(--border-color);
+}
+
+.info-card h3 {
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin-bottom: 0.7rem;
+}
+
+.info-card ul {
+    list-style-type: square;
+    list-style-position: inside;
+    font-weight: 300;
+    margin-bottom: 0.7rem;
+
+}
+
+.euro {
+    font-weight: 400;
+}
+
+.down-sector {
+    width: 16.875rem;
+}
+
+.down-sector button {
+    width: 16.875rem;
+    height: 3.75rem;
+    color: var(--color-text-and-background);
+    background-color: var(--black-color);
+    line-height: 1.5rem;
+    font-weight: 400;
+    margin-top: 0.5rem;
+}
+
+.down-sector button:hover {
+    background-color: var(--border-color);
+    color: var(--black-color);
+    border: none;
+}
+
+.faq {
+    padding: var(--padding-sections);
+    color: var(--color-text-and-background);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between
+}
+
+.h3-section {
+    max-width: 42.5rem;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.h3-section h2 {
+    font-weight: 400;
+    font-size: 2rem;
+    line-height: 2.5rem;
+}
+
+.accordion {
+    max-width: 42.5rem;
+}
+
+.item-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-bottom: var(--color-text-and-background) 1px solid;
+    padding-bottom: 4px;
+
+}
+
+.faq-togle-minus {
+    width: 1.3rem;
+    height: 0.18rem;
+    background-color: var(--color-text-and-background);
+}
+
+.faq-togle-minus:hover {
+    background-color: var(--border-color);
+}
+
+.faq-togle {
+    width: 1.3rem;
+    height: 1.3rem;
+    background:
+        linear-gradient(to right, transparent 35%, #FFFFFF 50%, #FFFFFF 65%, transparent 65%),
+        linear-gradient(to bottom, transparent 35%, #FFFFFF 50%, #FFFFFF 65%, transparent 65%);
+
+}
+
+.faq-togle:hover {
+    width: 1.3rem;
+    height: 1.3rem;
+    background:
+        linear-gradient(to right, transparent 35%, var(--border-color) 50%, var(--border-color) 65%, transparent 65%),
+        linear-gradient(to bottom, transparent 35%, var(--border-color) 50%, var(--border-color) 65%, transparent 65%);
+
+}
+
+.flex-h3-div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.flex-h3-div h3 {
+    padding: 1.25rem 0;
+}
+
+.item-wrapper h3 {
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+.flex-h3-div:hover h3 {
+    color: var(--border-color);
+}
+
+.form-submit {
+    background-color: var(--color-text-and-background);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 2.5rem;
+    gap: 1.25rem;
+}
+
+.form-submit h3 {
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+.form-submit button {
+    width: 16.875rem;
+    height: 3.75rem;
+    color: var(--color-text-and-background);
+    background-color: var(--black-color);
+    line-height: 1.5rem;
+    font-weight: 400;
+}
+
+.form-submit button:hover {
+    background-color: var(--border-color);
+    color: var(--black-color);
+    border: none;
+}
+
+.form-submit form {
+    display: flex;
+    gap: 0.5rem;
+    height: 3.75rem;
+    margin-bottom: 1.25rem;
+    padding: 0 1.25rem;
+}
+
+.form-submit input {
+    border: var(--black-color) 1px solid;
+    max-width: 23.75rem;
+    padding: 0 0.75rem;
+    min-width: 21.875rem;
+}
+
+.form-submit input::placeholder {
+    font-weight: 400;
+}
+
+.form-submit input:hover {
+    border-color: var(--border-color);
+}
+
+.contacts {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    padding: 1.25rem;
+}
+
+.contacts a {
+    padding: 0 1.25rem;
+}
+
+@media (max-width: 768px) {
+    .header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .links {
+        display: none;
+    }
+
+    .burger {
+        display: flex;
+        background: none;
+        border: none;
+        flex-direction: column;
+        gap: 6px;
+        align-items: flex-end;
+        padding-right: revert;
+        cursor: pointer;
+
+    }
+
+    .burger-line-first {
+        width: 12px;
+        height: 2px;
+        background-color: var(--color-text-and-background);
+
+    }
+
+    .burger-line {
+        width: 20px;
+        height: 2px;
+        background-color: var(--color-text-and-background);
+    }
+
+    .left-side {
+        padding: 3.75rem 0;
+        margin-right: 1.25rem;
+    }
+
+    .vertically-text {
+        font-size: 0.75rem;
+        line-height: 1rem;
+    }
+
+    .up-block {
+        padding-left: 0;
+        padding-right: 0;
+        gap: 2.5rem;
+    }
+
+    #hero-h1 {
+        font-size: 4.25rem;
+        line-height: 5rem;
+        font-weight: 300;
+    }
+
+    .center-side {
+        margin-right: 1.25rem;
+    }
+
+    .on-right-side-from-center {
+        display: none;
+    }
+
+    .on-right-side img {
+        width: 13.75rem;
+        height: 18.375rem;
+    }
+
+    .on-right-side {
+        align-items: start;
+    }
+
+    .my-name {
+        text-align: start;
+    }
+
+    .about-me {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about-me-and-photo img {
+        width: 100%;
+    }
+
+    #about-me-h2 {
+        margin-top: 2.5rem;
+        font-size: 2rem;
+        line-height: 2.5rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .about-me-on-right img {
+        display: none;
+    }
+
+    .up-section h2 {
+        font-size: 2rem;
+    }
+
+    .gallery {
+        margin-left: -2.375rem;
+    }
+
+    .first-photo img {
+        display: none;
+    }
+
+    .second-photo img {
+        padding-top: 7.5rem;
+        margin-left: -10.875rem;
+    }
+
+    .third-photo img {
+        transform: translateY(90px);
+    }
+
+    .fourst-photo img {
+        transform: translateY(100px);
+    }
+
+    .fivst-photo {
+        margin-top: 0;
+        align-self: self-end;
+    }
+
+    .choose {
+        grid-template-columns: repeat(2, 20rem);
+        grid-template-rows: repeat(2, 31.25rem);
+        column-gap: 1.25rem;
+        row-gap: 1.25rem;
+        justify-content: center;
+    }
+
+    .faq {
+        flex-direction: column;
+    }
+
+    .h3-section {
+        width: 45.5rem;
+    }
+
+    .accordion {
+        max-width: 100%;
+    }
+
+    .form-submit h3 .form {
+        padding: 0 1.25rem;
+    }
+
+    .form-submit input {
+        min-width: 14rem;
+        width: 16rem;
+    }
+
+    .form-submit button {
+        width: 200px;
+    }
+}
+
+@media (max-width: 380px) {
+    .left-side {
+        display: none;
+    }
+
+    .text-scroll {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 1.25rem;
+    }
+
+    .up-block {
+        padding: 3.75rem 0 0 0;
+        align-items: center;
+        text-align: center;
+    }
+
+    #hero-h1 {
+        font-size: 3.5rem;
+        line-height: 4rem;
+
+    }
+
+    .on-right-side {
+        padding: 0;
+        align-items: end;
+        padding-bottom: 3.75rem;
+        gap: 3.75rem;
+
+    }
+
+    .up-section {
+        max-width: 22.5rem;
+        width: 21.25rem;
+    }
+
+    .first-photo,
+    .second-photo,
+    .fivst-photo,
+    .sixst-photo {
+        display: none;
+    }
+
+    .choose {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .h3-section {
+        white-space: wrap;
+        max-width: 17.5rem;
+    }
+
+    .form-submit form{
+        flex-direction: column;
+        height: 12.25rem;
+
+    }
+
+    .form button {
+        width: 100%;
+    }
+
+    .form input {
+        width: 21.25rem;
+        height: 3.75rem;
+    }
+    .contacts{
+        flex-direction: column;
+    }
+
+}
