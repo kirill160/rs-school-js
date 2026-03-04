@@ -142,13 +142,11 @@ trackSlider.addEventListener('touchstart', (e) => { events = e });
 trackSlider.addEventListener('touchmove', (e) => {
     if (events) {
         if (events.touches[0].pageX < e.touches[0].pageX) {
-            console.log('right side', trackSlider.getBoundingClientRect());
             checkRightborderWindow()
             position = events.touches[0].pageX  -  e.touches[0].pageX;
             trackSlider.style.transform = `translateX(+${position}px)`;
         }
         if (events.touches[0].pageX > e.touches[0].pageX) {
-            console.log('left side', trackSlider.getBoundingClientRect());
             checkLefttborderWindow()
             position = events.touches[0].pageX - e.touches[0].pageX;
             trackSlider.style.transform = `translateX(+${position}px)`;
