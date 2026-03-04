@@ -13,6 +13,7 @@
     --margin-right-hero: 1.25rem;
     --padding-sections: 3.75rem 1.25rem 3.75rem 1.25rem;
     --border-color: #FF3C3C;
+    --pointer: pointer;
 }
 
 html {
@@ -23,6 +24,7 @@ html {
 body {
     font-family: 'Oswald', sans-serif;
     background-color: var(--black-color);
+    overflow-x: hidden;
 }
 
 a {
@@ -32,6 +34,7 @@ a {
 
 a:hover {
     color: var(--border-color);
+    cursor: var(--pointer);
 }
 
 p {
@@ -42,6 +45,8 @@ p {
 button:hover {
     background-color: var(--border-color);
     color: var(--black-color);
+    cursor: var(--pointer);
+
 }
 
 .header {
@@ -50,7 +55,8 @@ button:hover {
     width: 100%;
 }
 
-.burger {
+.burger,
+.burger-menu {
     display: none;
 }
 
@@ -235,6 +241,8 @@ button:hover {
     margin-left: -19px;
     margin-right: -18px;
     gap: 1.25rem;
+    overflow: hidden;
+    position: relative;
 }
 
 .second-photo {
@@ -309,17 +317,18 @@ button:hover {
 }
 
 .down-sector {
-    width: 16.875rem;
+    max-width: 16.875rem;
 }
 
 .down-sector button {
-    width: 16.875rem;
+    max-width: 16.875rem;
     height: 3.75rem;
     color: var(--color-text-and-background);
     background-color: var(--black-color);
     line-height: 1.5rem;
     font-weight: 400;
     margin-top: 0.5rem;
+    width: stretch;
 }
 
 .down-sector button:hover {
@@ -333,7 +342,9 @@ button:hover {
     color: var(--color-text-and-background);
     display: flex;
     flex-direction: row;
-    justify-content: space-between
+    justify-content: space-between;
+    max-height: 58.75rem;
+    height: 100%;
 }
 
 .h3-section {
@@ -350,8 +361,10 @@ button:hover {
 }
 
 .accordion {
-    max-width: 42.5rem;
+    width: 42.5rem;
+    height: 42.25rem;
 }
+
 
 .item-wrapper {
     display: flex;
@@ -362,15 +375,6 @@ button:hover {
 
 }
 
-.faq-togle-minus {
-    width: 1.3rem;
-    height: 0.18rem;
-    background-color: var(--color-text-and-background);
-}
-
-.faq-togle-minus:hover {
-    background-color: var(--border-color);
-}
 
 .faq-togle {
     width: 1.3rem;
@@ -378,7 +382,23 @@ button:hover {
     background:
         linear-gradient(to right, transparent 35%, #FFFFFF 50%, #FFFFFF 65%, transparent 65%),
         linear-gradient(to bottom, transparent 35%, #FFFFFF 50%, #FFFFFF 65%, transparent 65%);
+     transition: all 0.3s ease; 
 
+}
+
+.item-wrapper.actives .faq-togle {
+
+    background:
+        linear-gradient(to right, transparent 35%, #FFFFFF 50%, #FFFFFF 65%, transparent 65%),
+        linear-gradient(to bottom, transparent 0%, transparent 100%);
+        transform: rotate(90deg);
+}
+.item-wrapper.actives .faq-togle:hover {
+
+    background:
+        linear-gradient(to right, transparent 35%,  var(--border-color)50%,  var(--border-color) 65%, transparent 65%),
+        linear-gradient(to bottom, transparent 0%, transparent 100%);
+        transform: rotate(90deg);
 }
 
 .faq-togle:hover {
@@ -425,6 +445,7 @@ button:hover {
     font-weight: 400;
     font-size: 1.25rem;
     line-height: 1.75rem;
+    text-align: center;
 }
 
 .form-submit button {
@@ -479,6 +500,101 @@ button:hover {
     padding: 0 1.25rem;
 }
 
+
+.modal-window {
+    background-color: var(--color-text-and-background);
+    padding: var(--padding-sections);
+    width: 31.25rem;
+    height: 22.25rem;
+    position: fixed;
+    z-index: 50;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    width: 23.75rem;
+    height: 14.75rem;
+
+}
+
+.modal-form h3 {
+    font-weight: 400;
+    line-height: 1.75rem;
+}
+
+.modal-form input {
+    width: 100%;
+    height: 3.75rem;
+    border: 0.0625rem solid;
+    padding: 0 0.75rem;
+}
+
+.modal-form button {
+    width: 100%;
+    height: 3.75rem;
+    color: var(--color-text-and-background);
+    background-color: var(--black-color);
+}
+
+.close-form {
+    position: absolute;
+    top: -1.1875rem;
+    right: -1.5625rem;
+    padding: 1.875rem;
+    cursor: pointer;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 40;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    cursor: pointer;
+
+}
+.answer {
+    display: none;
+}
+.active{
+    display: block;
+}
+.left-side-slider, .right-side-slider{
+    position: absolute;
+    max-height: 41.1875rem;
+    max-width: 26.9375rem;
+    width: 100%;
+    height: 100%;
+}
+.left-side-slider{
+    left:0px;
+    top:10px;
+}
+.right-side-slider{
+    right: 0px;
+    top: 10px;
+}
+.track-slider{
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: center;
+}
+
 @media (max-width: 768px) {
     .header {
         display: flex;
@@ -506,6 +622,8 @@ button:hover {
         width: 12px;
         height: 2px;
         background-color: var(--color-text-and-background);
+        transition: width 0.3s ease, transform 0.3s ease;
+        transform-origin: center center;
 
     }
 
@@ -513,6 +631,18 @@ button:hover {
         width: 20px;
         height: 2px;
         background-color: var(--color-text-and-background);
+        transition: width 0.3s ease, transform 0.3s ease;
+        transform-origin: center center;
+    }
+
+    .close.burger-line-first {
+        width: 20px;
+        transform: rotate(45deg);
+
+    }
+
+    .close.burger-line {
+        transform: rotate(-45deg);
     }
 
     .left-side {
@@ -607,6 +737,9 @@ button:hover {
         margin-top: 0;
         align-self: self-end;
     }
+    .sixst-photo{
+        display: none;
+    }
 
     .choose {
         grid-template-columns: repeat(2, 20rem);
@@ -640,11 +773,91 @@ button:hover {
     .form-submit button {
         width: 200px;
     }
+
+    .burger-menu {
+        display: flex;
+        position: fixed;
+        top: 4.0625rem;
+        max-width: 48rem;
+        width: 100%;
+        height: 100vh;
+        z-index: 50;
+        background-color: var(--black-color);
+        left: 0;
+        transform: translateX(100%);
+        transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+        opacity: 0;
+        pointer-events: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .burger-menu-show {
+        flex-direction: column;
+        align-content: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        transform: translateX(0);
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .links-burger {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .links-burger a {
+        padding: 1.25rem 0;
+    }
 }
 
 @media (max-width: 380px) {
     .left-side {
         display: none;
+    }
+
+    .burger-menu {
+        display: flex;
+        position: fixed;
+        top: 4.0625rem;
+        max-width: 23.75rem;
+        width: 100%;
+        height: 100vh;
+        z-index: 50;
+        background-color: var(--black-color);
+        left: 0;
+        transform: translateX(100%);
+        transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+        opacity: 0;
+        pointer-events: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .burger-menu-show {
+        flex-direction: column;
+        align-content: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        transform: translateX(0);
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .links-burger {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .links-burger a {
+        padding: 1.25rem 0;
     }
 
     .text-scroll {
@@ -698,7 +911,7 @@ button:hover {
         max-width: 17.5rem;
     }
 
-    .form-submit form{
+    .form-submit form {
         flex-direction: column;
         height: 12.25rem;
 
@@ -712,8 +925,50 @@ button:hover {
         width: 21.25rem;
         height: 3.75rem;
     }
-    .contacts{
+
+    .contacts {
         flex-direction: column;
+    }
+
+    .burger-line-first {
+        width: 12px;
+        height: 2px;
+        background-color: var(--color-text-and-background);
+        transition: width 0.3s ease, transform 0.3s ease;
+        transform-origin: center center;
+
+    }
+
+    .burger-line {
+        width: 20px;
+        height: 2px;
+        background-color: var(--color-text-and-background);
+        transition: width 0.3s ease, transform 0.3s ease;
+        transform-origin: center center;
+    }
+
+    .close.burger-line-first {
+        width: 20px;
+        transform: rotate(45deg);
+
+    }
+
+    .close.burger-line {
+        transform: rotate(-45deg);
+    }
+    .modal-window{
+        width: 21.25rem;
+        height: 24rem;
+    }
+    .modal-form{
+        width: 100%;
+        height: 100%;
+    }
+    .modal-form h3{
+        text-align: center;
+    }
+    .left-side-slider, .right-side-slider{
+        display: none;
     }
 
 }
